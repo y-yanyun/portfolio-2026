@@ -1,0 +1,44 @@
+[
+  {
+    "id": "jinrishi-board",
+    "title": "今日史 APP · UI 设计综合展板",
+    "category": "UI/UX",
+    "description": "以「历史上的今天」为线索的文化类 APP 视觉与交互方案，涵盖低保真、高保真与综合展板。",
+    "cover": "/portfolio-2026/images/works/jinrishi-board.jpg",
+    "tags": [
+      "UI 设计",
+      "移动应用",
+      "文化产品"
+    ],
+    "year": 2026,
+    "link": ""
+  },
+  {
+    "id": "lingshan-identity",
+    "title": "灵山心生活 IP 形象设计",
+    "category": "IP 形象",
+    "description": "「踏灵山石阶 · 听古制梵音」旅游 IP 形象、表情包、海报与衍生文创系统。",
+    "cover": "/portfolio-2026/images/works/lingshan-01.jpg",
+    "tags": [
+      "IP 形象",
+      "角色设定",
+      "文创"
+    ],
+    "year": 2025,
+    "link": ""
+  },
+  {
+    "id": "little-prince",
+    "title": "小王子的星愿 · 主题海报",
+    "category": "视觉海报",
+    "description": "《小王子》主题视觉海报，以薄荷蓝与奶油黄构建轻盈的童话想象。",
+    "cover": "/portfolio-2026/images/works/little-prince.jpg",
+    "tags": [
+      "海报设计",
+      "插画",
+      "色彩构成"
+    ],
+    "year": 2025,
+    "link": ""
+  }
+]

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>正在打开 · 董天斐个人作品集</title>
+    <style>
+      html, body {
+        margin: 0;
+        height: 100%;
+        background: #0B0B10;
+        color: #F4F0EC;
+        font-family: Georgia, 'Times New Roman', serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <p>✦ 正在打开作品集…</p>
+    <script>
+      (function () {
+        var base = '/portfolio-2026/';
+        var path = window.location.pathname;
+        var target = base;
+        if (path.indexOf(base) === 0 && path !== base + '404.html') {
+          try {
+            sessionStorage.setItem('gp_spa_path', path + window.location.search + window.location.hash);
+          } catch (e) {}
+        }
+        window.location.replace(target);
+      })();
+    </script>
+  </body>
+</html>

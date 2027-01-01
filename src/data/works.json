@@ -1,0 +1,141 @@
+[
+  {
+    "id": "jinrishi-board",
+    "title": "今日史 APP · UI 设计综合展板",
+    "category": "UI/UX",
+    "year": 2026,
+    "client": "董天斐",
+    "description": "以「历史上的今天」为线索的文化类 APP，将年表、日历与名人名言编织为可阅读的时间叙事。",
+    "fullDescription": "围绕「今日史」打造的完整移动应用视觉方案。以米白纸感与绛红纹样构成温润而克制的东方气质，从 Logo、色彩与图标体系，到首页、历史年表、今日日历、名人名言与个人主页，形成低保真原型、高保真界面与综合展板的完整设计链路。",
+    "thumbnail": "/portfolio-2026/images/works/jinrishi-board.jpg",
+    "images": [
+      "/portfolio-2026/images/works/jinrishi-board.jpg",
+      "/portfolio-2026/images/works/jinrishi-home.jpg",
+      "/portfolio-2026/images/works/jinrishi-loading.jpg",
+      "/portfolio-2026/images/works/jinrishi-timeline.jpg",
+      "/portfolio-2026/images/works/jinrishi-web.jpg",
+      "/portfolio-2026/images/works/jinrishi-long.jpg"
+    ],
+    "tags": [
+      "UI 设计",
+      "移动应用",
+      "文化产品",
+      "视觉规范"
+    ],
+    "isFeatured": true,
+    "likes": 0,
+    "hasDemo": true
+  },
+  {
+    "id": "lingshan-identity",
+    "title": "灵山心生活 IP 形象设计",
+    "category": "IP 形象",
+    "year": 2025,
+    "client": "踏灵山石阶 · 听古制梵音 — 灵山旅游 IP 设计",
+    "description": "以「灵小禅、灵小僧、灵小龙」三位角色构建灵山旅游 IP，贯通表情包、三视图、标准色与文创应用。",
+    "fullDescription": "以「踏灵山石阶，听古制梵音」为主题，从青火缭绕的古寺到层叠的生态茶园，将灵山的文化气质转译为亲切而富有叙事感的 IP 形象。设定角色性格、标准色与三视图，延展表情包、插画邮票、建筑徽章、主题海报及衍生文创，形成完整的旅游视觉体验。",
+    "thumbnail": "/portfolio-2026/images/works/lingshan-01.jpg",
+    "images": [
+      "/portfolio-2026/images/works/lingshan-01.jpg",
+      "/portfolio-2026/images/works/lingshan-02.jpg",
+      "/portfolio-2026/images/works/lingshan-03.jpg",
+      "/portfolio-2026/images/works/lingshan-04.jpg"
+    ],
+    "tags": [
+      "IP 形象",
+      "角色设定",
+      "表情包",
+      "文旅文创"
+    ],
+    "isFeatured": true,
+    "likes": 0
+  },
+  {
+    "id": "little-prince",
+    "title": "小王子的星愿 · 主题海报",
+    "category": "视觉海报",
+    "year": 2025,
+    "client": "Le Petit Prince · 视觉海报设计",
+    "description": "以薄荷蓝与奶油黄铺陈童话想象，用自由线条勾勒星球、玫瑰、狐狸与金色发丝。",
+    "fullDescription": "围绕《小王子》的诗意与纯真进行海报视觉创作。以大面积薄荷蓝为底，奶油黄与柔和的珊瑚、雾绿构建轻盈层次；手绘感黑色轮廓串联星球、酒杯、星星、玫瑰与狐狸等经典意象，让文字与图形在留白中呼吸，呈现不设限的童话叙事。",
+    "thumbnail": "/portfolio-2026/images/works/little-prince.jpg",
+    "images": [
+      "/portfolio-2026/images/works/little-prince.jpg"
+    ],
+    "tags": [
+      "海报设计",
+      "插画",
+      "版式",
+      "色彩构成"
+    ],
+    "isFeatured": true,
+    "likes": 0
+  },
+  {
+    "id": "jinrishi-hifi",
+    "title": "今日史 APP · 高保真界面与信息架构",
+    "category": "UI/UX",
+    "year": 2026,
+    "client": "董天斐",
+    "description": "从历史年表到「历史上的今天」，梳理多级信息层级与日常浏览动线的界面方案。",
+    "fullDescription": "在低保真验证基础上完成高保真界面深化：首页以「历史今日」与日历卡片建立每日仪式感，二级分类涵盖帝王君主、将帅军事、文臣谋士、思想文化、科学技术等维度，配合加载状态与空状态设计，保证信息密度与阅读节奏的平衡。",
+    "thumbnail": "/portfolio-2026/images/works/jinrishi-home.jpg",
+    "images": [
+      "/portfolio-2026/images/works/jinrishi-home.jpg",
+      "/portfolio-2026/images/works/jinrishi-timeline.jpg",
+      "/portfolio-2026/images/works/jinrishi-loading.jpg",
+      "/portfolio-2026/images/works/jinrishi-long.jpg"
+    ],
+    "tags": [
+      "高保真",
+      "信息架构",
+      "交互原型",
+      "移动端"
+    ],
+    "isFeatured": false,
+    "likes": 0
+  },
+  {
+    "id": "lingshan-illustrations",
+    "title": "灵山 IP · 插画延伸与建筑海报",
+    "category": "IP 形象",
+    "year": 2025,
+    "client": "踏灵山石阶 · 听古制梵音 — 灵山旅游 IP 设计",
+    "description": "以邮票式插画与建筑徽章延展灵山 IP，将百子戏弥勒、灵山梵宫等符号转化为系列视觉。",
+    "fullDescription": "将三位 IP 角色置入灵山标志性场景，形成四枚邮票式插画；进一步结合梵音、梵画、画栋与灵河等主题制作系列海报，并提炼百子戏弥勒、天下第一掌、灵山梵宫、五印坛城等建筑元素为徽章图形，建立可延展的文化视觉资产。",
+    "thumbnail": "/portfolio-2026/images/works/lingshan-03.jpg",
+    "images": [
+      "/portfolio-2026/images/works/lingshan-03.jpg",
+      "/portfolio-2026/images/works/lingshan-02.jpg"
+    ],
+    "tags": [
+      "插画",
+      "海报",
+      "建筑徽章",
+      "系列化"
+    ],
+    "isFeatured": false,
+    "likes": 0
+  },
+  {
+    "id": "lingshan-cultural",
+    "title": "灵山 IP · 衍生文创与贴纸系统",
+    "category": "IP 形象",
+    "year": 2025,
+    "client": "踏灵山石阶 · 听古制梵音 — 灵山旅游 IP 设计",
+    "description": "让角色走出画面，落入鼠标垫、挂绳、徽章、杯具、帆布袋、拼图与毛绒玩偶等日常物件。",
+    "fullDescription": "围绕文旅消费场景进行 IP 衍生设计：既有鼠标垫、口罩、挂绳、手机壳、帆布袋等实用物件，也有拼图、贴纸、红包与毛绒公仔等情感化产品。通过统一的角色比例与配色规范，使 IP 在不同材质与尺度下保持一致的识别度与亲和力。",
+    "thumbnail": "/portfolio-2026/images/works/lingshan-04.jpg",
+    "images": [
+      "/portfolio-2026/images/works/lingshan-04.jpg"
+    ],
+    "tags": [
+      "衍生文创",
+      "周边设计",
+      "IP 应用",
+      "贴纸"
+    ],
+    "isFeatured": false,
+    "likes": 0
+  }
+]

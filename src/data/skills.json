@@ -1,0 +1,93 @@
+[
+  {
+    "id": "skill-uiux",
+    "label": "UI / UX 界面设计",
+    "shortDesc": "移动端界面与信息层级梳理",
+    "fullDesc": "从低保真原型到高保真视觉落地的完整流程实践，关注信息架构、阅读节奏与细节一致性，让内容密集的文化类产品依然轻盈易读。",
+    "tools": [
+      "Figma",
+      "Photoshop",
+      "Illustrator",
+      "原型设计"
+    ],
+    "image": "/portfolio-2026/images/works/jinrishi-home.jpg",
+    "proficiency": 90,
+    "category": "设计类",
+    "icon": "Layout"
+  },
+  {
+    "id": "skill-ip",
+    "label": "IP 形象设计",
+    "shortDesc": "角色设定、三视图与表情体系",
+    "fullDesc": "围绕文化主题提炼角色性格与视觉语言，完成三视图、标准色、表情包及多场景延展，构建有温度、可记忆的 IP 形象系统。",
+    "tools": [
+      "Illustrator",
+      "Photoshop",
+      "手绘草图"
+    ],
+    "image": "/portfolio-2026/images/works/lingshan-01.jpg",
+    "proficiency": 92,
+    "category": "设计类",
+    "icon": "Palette"
+  },
+  {
+    "id": "skill-poster",
+    "label": "视觉海报与版式",
+    "shortDesc": "主题海报、网格与文字编排",
+    "fullDesc": "以色彩、线条与留白建立画面的呼吸感，兼顾标题的视觉冲击与叙事细节，让主题在第一时间被感知、被记住。",
+    "tools": [
+      "Illustrator",
+      "Photoshop",
+      "AE (After Effects)"
+    ],
+    "image": "/portfolio-2026/images/works/little-prince.jpg",
+    "proficiency": 88,
+    "category": "设计类",
+    "icon": "Image"
+  },
+  {
+    "id": "skill-illustration",
+    "label": "插画与图形延展",
+    "shortDesc": "叙事插画、邮票与徽章系统",
+    "fullDesc": "以系列化思维创作插画与图形符号，适配海报、邮票、徽章、贴纸与文创载体，保持视觉语言在不同媒介中的连贯性。",
+    "tools": [
+      "Procreate",
+      "Illustrator",
+      "Photoshop"
+    ],
+    "image": "/portfolio-2026/images/works/lingshan-03.jpg",
+    "proficiency": 86,
+    "category": "设计类",
+    "icon": "Pencil"
+  },
+  {
+    "id": "skill-system",
+    "label": "视觉规范与展示",
+    "shortDesc": "色彩体系、标准色与综合展板",
+    "fullDesc": "将零散的创意整理为可复用的设计规范，并通过清晰的展板编排呈现设计逻辑，使方案从概念到落地都有据可循。",
+    "tools": [
+      "Figma",
+      "Illustrator",
+      "AE (After Effects)"
+    ],
+    "image": "/portfolio-2026/images/works/jinrishi-board.jpg",
+    "proficiency": 89,
+    "category": "工具类",
+    "icon": "Box"
+  },
+  {
+    "id": "skill-research",
+    "label": "文化主题转译",
+    "shortDesc": "从文本内容到视觉叙事",
+    "fullDesc": "善于从历史文化、文学意象与地域气质中提炼视觉母题，将抽象情绪转化为具体的色彩、图形与交互体验。",
+    "tools": [
+      "主题调研",
+      "情绪板",
+      "用户动线"
+    ],
+    "image": "/portfolio-2026/images/works/lingshan-04.jpg",
+    "proficiency": 87,
+    "category": "软技能",
+    "icon": "Video"
+  }
+]

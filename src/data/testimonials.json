@@ -1,0 +1,32 @@
+[
+  {
+    "id": "note-01",
+    "name": "设计手记 · 壹",
+    "title": "关于今日史",
+    "company": "UI / UX",
+    "avatar": "/portfolio-2026/images/works/jinrishi-loading.jpg",
+    "rating": 5,
+    "content": "历史不必是厚重的。我希望打开「今日史」的那一刻，像翻开一张温润的旧日历：绛红是印章，米白是纸，年表与名人名言安静地等在那里，等一个人与某一天不期而遇。",
+    "project": "jinrishi-board"
+  },
+  {
+    "id": "note-02",
+    "name": "设计手记 · 贰",
+    "title": "关于灵山 IP",
+    "company": "IP 形象",
+    "avatar": "/portfolio-2026/images/works/lingshan-01.jpg",
+    "rating": 5,
+    "content": "「踏灵山石阶，听古制梵音」不只是一句主题词。把古寺的静、茶园的青与灵小龙的灵动收进三个角色里，让传统文化以更亲切的表情被看见，是这次创作最想留住的温度。",
+    "project": "lingshan-identity"
+  },
+  {
+    "id": "note-03",
+    "name": "设计手记 · 叁",
+    "title": "关于小王子的星愿",
+    "company": "视觉海报",
+    "avatar": "/portfolio-2026/images/works/little-prince.jpg",
+    "rating": 5,
+    "content": "童话最动人的部分，是它允许线条自由地弯、颜色轻轻地撞。用薄荷蓝托住整片想象，让玫瑰、星球与狐狸在画面里各自发亮，留给观者一点属于自己的星辰。",
+    "project": "little-prince"
+  }
+]
